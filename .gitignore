@@ -1,0 +1,38 @@
+# =========================
+# Python & Streamlit Project Gitignore
+# =========================
+
+# ---- Virtual environment ----
+venv/
+env/
+.venv/
+
+# ---- Python cache / compiled files ----
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ---- Streamlit cache & logs ----
+.streamlit/
+logs/
+
+# ---- Model artifacts ----
+*.pkl
+*.joblib
+
+# ---- Jupyter notebooks checkpoint folders ----
+.ipynb_checkpoints/
+
+# ---- IDE / Editor specific ----
+.vscode/
+.idea/
+
+# ---- System / OS generated files ----
+.DS_Store
+Thumbs.db
+
+# ---- Temporary or backup files ----
+*.tmp
+*.bak
+*.swp
